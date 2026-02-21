@@ -1,0 +1,32 @@
+{
+  "name": "temp-mail-vercel",
+  "version": "1.0.0",
+  "description": "Temp Mail Server untuk Vercel - Serverless compatible",
+  "main": "api/index.js",
+  "scripts": {
+    "start": "node api/index.js",
+    "dev": "nodemon api/index.js",
+    "vercel-build": "echo 'Build complete'",
+    "vercel-dev": "vercel dev"
+  },
+  "keywords": [
+    "temp-mail",
+    "vercel",
+    "serverless",
+    "email",
+    "temporary-email"
+  ],
+  "author": "Temp Mail",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.x"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2",
+    "vercel": "^32.5.0"
+  }
+}
